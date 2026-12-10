@@ -1,0 +1,7 @@
+PySide6
+google-genai
+psutil
+keyring
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2

@@ -1,0 +1,20 @@
+# Environnement et fichiers générés
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+
+# SECRETS : ne jamais publier
+credentials.json
+token.json
+*.key
+.env
+.mon_agent/
+profil.txt
+moteur.json
+modele.txt
+erreurs.log
+journal.log
+*.db
